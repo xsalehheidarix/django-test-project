@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>profile</title>
+    <style>
+* {
+    margin: 0px;
+    padding: 0px;
+}
+/* header */
+header {
+    width: 100%;
+    height: 10vh;
+    background: linear-gradient(135deg, rgb(55, 0, 255), rgb(98, 0, 255)70%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h1 {
+    color: white;
+}
+.log_in {
+    text-decoration: none;
+}
+/* nav */
+nav {
+    width: 100%;
+    height: 9vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.post_button {
+    width: 10%;
+    height: 5vh;
+    background: linear-gradient(135deg, rgb(55, 0, 255), rgb(98, 0, 255)70%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    margin: 0px 5px;
+}
+.post_link {
+    color: white;
+    text-decoration: none;
+}
+/* profile info */
+.profile_info {
+    width: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+}
+.profile_img {
+    color: white;
+    border-radius: 100px;
+    border: 2px solid white;
+    margin: 5px 5px;
+}
+
+.profile_username {
+    font-size: 30px;
+    color: white;
+    text-align: center;
+    display: flex;
+}
+.bio {
+    color: white;
+    height: 35px;
+    
+}
+/* section */
+section {
+    width: 100%;
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, rgb(55, 0, 255), rgb(98, 0, 255)70%);
+    padding-bottom: 3vh;
+}
+.view_port {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: black;
+    border-radius: 20px;
+    margin-top: 3vh;
+}
+.edit {
+    width: 100%;
+    display: flex;  
+}
+.delet_button {
+    width: 10vh;
+    background: linear-gradient(135deg, rgb(71, 1, 1), rgb(255, 38, 0)70%);
+    display: flex;
+    justify-content: center;
+    margin-top: 3vh;
+    border-radius: 5px;
+    margin-left: 3vh;
+}
+.edit_button {
+    width: 10vh;
+    background: linear-gradient(135deg, rgb(15, 71, 1), rgb(1, 165, 138)70%);
+    display: flex;
+    justify-content: center;
+    margin-top: 3vh;
+    border-radius: 5px;
+    margin-left: 1vh;
+}
+.comment_button {
+    width: 15vh;
+    background: linear-gradient(135deg, rgb(5, 39, 114), rgb(8, 141, 194)70%);
+    display: flex;
+    justify-content: center;
+    margin-bottom: 3vh;
+    border-radius: 5px;
+    margin-left: 3.5vh;
+}
+.like_button {
+    width: 10vh;
+    background: linear-gradient(135deg, rgb(83, 0, 0), rgb(163, 0, 0)70%);
+    display: flex;
+    justify-content: center;
+    margin-bottom: 3vh;
+    border-radius: 5px;
+    margin-left: 3.5vh;
+}
+.post_titel_box {
+    min-width: 30%;
+    background: linear-gradient(135deg, rgb(55, 0, 255), rgb(98, 0, 255)70%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3vh;
+    padding: 1vh;
+    color: white;
+    border-radius: 10px;
+}
+.post_image_box {
+    width: 81%;
+    margin-top: 3vh;
+    display: flex;
+    justify-content: center;
+}
+.post_image {
+    border-radius: 10px;
+    width: 100%;
+}
+.post_body_box {
+    width: 80%;
+    background: linear-gradient(135deg, rgb(55, 0, 255), rgb(98, 0, 255)70%);
+    margin-top: 3vh;
+    color: white;
+    padding: 1vh;
+    border-radius: 10px;
+}
+.post_date_box {
+    background: linear-gradient(135deg, rgb(55, 0, 255), rgb(98, 0, 255)70%);
+    margin: 1vh 0px 3vh 0px;
+    padding: 0.2vh 1vh;
+    color: white;
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+}
+.comment_box {
+    width: 80%;
+    background-color: gray;
+    padding: 1vh;
+    border-radius: 10px;
+    margin-bottom: 3vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.comment_text_box {
+    width: 80%;
+    background: linear-gradient(135deg, rgb(0, 110, 255), rgb(0, 4, 255)70%);
+    margin: 1vh 0;
+    color: white;
+    padding: 1vh;
+    border-radius: 10px;
+}
+.comment_author_box {
+    min-width: 30%;
+    background: linear-gradient(135deg, rgb(0, 110, 255), rgb(0, 4, 255)70%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1vh;
+    padding: 1vh;
+    color: white;
+    border-radius: 10px;
+}
+/* message */
+.mesaage_list {
+    width: 100%;
+    background-color: rgb(65, 65, 65);
+}
+.message_box {
+    background-color: rgb(0, 103, 187);
+    width: 30%;
+    margin: 5vh 10vh;
+    padding: 3vh;
+    border-radius: 20px;
+}
+.message {
+    color: white;
+}
+.profile_url {
+    color: white;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>salehheidari</h1>
+    </header>
+    <nav>
+        <div class="post_button">
+            <a href="/" class="post_link">home page</a>
+        </div>
+        <div class="post_button">
+            <a href="/update_profile/" class="post_link">profile info</a>
+        </div>
+    </nav>
+    <div class="profile_info">
+        <img src="../../{{ profile.image.url }}" width="100px" height="100px" class="profile_img">
+        <div class="information">
+            <div class="username">
+                <h5 class="profile_username">{{ user.username }}</h5>
+            </div>
+            <div class="bio">
+                <p>{{ profile.bio }}</p>
+            </div>
+        </div>
+    </div>
+    <section>
+        {% for post in post_list %}
+            <div class="view_port">
+                <div class="edit">
+                    <div class="delet_button">
+                        <a href="/delet/{{ post.id }}/" class="post_link">delet</a>
+                    </div>
+                    <div class="edit_button">
+                        <a href="/update/{{ post.id }}/" class="post_link">update</a>
+                    </div>
+                </div>
+                <div class="post_titel_box">
+                    <h4 class="post_titel">{{ post.author }}</h4>
+                </div>
+                <div class="post_titel_box">
+                    <h4 class="post_titel">{{ post.titel }}</h4>
+                </div>
+                <div class="post_image_box">
+                    <img src="../..{{ post.image.url }}" alt="" class="post_image">
+                </div>
+                <div class="post_body_box">
+                    <p class="post_body">{{ post.caption }}</p>
+                </div>
+                <div class="post_date_box">
+                    <small class="post_date">{{ post.date }}</small>
+                </div>
+                <div class="edit">
+                    <div class="comment_button">
+                        <a href="/Interaction/comment/{{ post.id }}/" class="post_link">
+                            comment {{ post.comment_count }}
+                        </a>
+                    </div>
+                    <div class="like_button">
+                        <a href="/Interaction/like/{{ post.id }}/" class="post_link">
+                            like {{ post.like_count }}
+                        </a>
+                    </div>
+                </div>
+                {% for comment in comment_list %}
+                    {% if post.id == comment.post_id %}
+                        {% for user in user_list %}
+                            {% if user.id == comment.author_id %}
+                                <div class="comment_box">
+                                    <div class="comment_author_box">
+                                        <p class="post_body">{{ user.username }}</p>
+                                    </div>
+                                    <div class="comment_text_box">
+                                        <p class="post_body">{{ comment.text }}</p>
+                                    </div>
+                                </div>
+                            {% endif %}
+                        {% endfor %}
+                    {% endif %}
+                {% endfor %}
+            </div>
+        {% endfor %}
+        
+    </section>
+</body>
+</html>

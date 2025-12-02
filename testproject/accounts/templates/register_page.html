@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>page 2</title>
+    <link rel="shortcut icon" href="./img/Artboard 1@2x-8 copy.png" type="image/x-icon">
+    <style>
+body {
+    height: 700px;
+    display: grid;
+    justify-content: center;
+    padding-top: 150px;
+    background: linear-gradient(135deg, rgb(0, 4, 255) 0%, rgb(77, 0, 139) 60%);
+}
+.d1 {
+    width: 280px;
+    height: 380px;
+    background-color: rgba(39, 39, 39, 0.281);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: white solid 3px;
+    border-radius: 35px;
+    transition: 0.3s;
+}
+.d1:hover {
+    box-shadow: 0px 0px 100px 7px gray;
+}
+h1 {
+    margin-top: 35px;
+    color: white;
+}
+.form1 {
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.d2 {
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    
+}
+.i1 {
+    height: 25px;
+    border: 0px;
+    border-radius: 45px;
+    padding-left: 10px;
+    padding-bottom: 5px;
+    margin-top: 3px;
+    outline: none;
+    transition: 0.3s;
+}
+.i1:hover {
+    box-shadow: 0px 0px 10px 2px gray;
+    background-color: rgb(214, 214, 214);
+}
+.i1:focus {
+    box-shadow: 0px 0px 10px 2px gray;
+    background-color: rgb(214, 214, 214);
+}
+.l1 {
+    margin-left: 10px;
+    color: white;
+    font-size: 14px;
+}
+.d3 {
+    margin-top: 10px;
+    width: 65px;
+    height: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.i2 {
+    width: 100px;
+    height: 32px;
+    border: 0px;
+    border-radius: 45px;
+    transition: 0.3s;
+}
+.i2:hover {
+    box-shadow: 0px 0px 10px 2px gray;
+}
+.login {
+    margin: 2vh 0;
+}
+.login_account {
+    color: white;
+    text-decoration: none;
+}
+.login_account:hover {
+    color: aqua;
+}
+    </style>
+</head>
+<body>
+    <div class="d1">
+        <h1>create account</h1>
+        <form action="" class="form1" method="post">
+            {% csrf_token %}
+            <div class="d2">
+                <label for="username" class="l1">username: </label>
+                {{ form.username }}<br>
+            </div>
+            <div class="d2">
+                <label for="email" class="l1">email: </label>
+                {{ form.email }}<br>
+            </div>
+            <div class="d2">
+                <label for="password" class="l1">password: </label>
+                {{ form.password }}<br>
+            </div>
+            <div class="d3">
+                <input type="submit" name="" value="create account" class="i2"><br>
+            </div>
+            <div class="login">
+                <a href="/accounts/login/" class="login_account">login to your account</a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
